@@ -8,7 +8,7 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 
 ## 📘 Description
 
-- **Base Class:** `Details`
+- **Base Class:** Details
   - Stores common attributes: `name`, `age`
   - Provides methods: `getName()`, `getAge()`
 
@@ -31,6 +31,9 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
+<img width="882" height="647" alt="Screenshot 2026-12-18 152401" src="https://github.com/user-attachments/assets/aa798e34-e03c-478e-83d6-1988da934e49" />
+<img width="885" height="625" alt="Screenshot 2026-12-18 152409" src="https://github.com/user-attachments/assets/e45e312d-a9cb-42a4-8e40-f843880eee32" />
+
+# Sample Output
+<img width="1268" height="365" alt="Screenshot 2026-12-18 152030" src="https://github.com/user-attachments/assets/db342346-265b-4946-8bed-f43e69ad90da" />
 
