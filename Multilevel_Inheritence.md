@@ -26,7 +26,10 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Add code here
+<img width="1270" height="652" alt="Screenshot 2026-12-18 152614" src="https://github.com/user-attachments/assets/71c8e8e8-4ecd-409b-920a-52b867f44051" />
+<img width="1263" height="282" alt="Screenshot 2026-12-18 152624" src="https://github.com/user-attachments/assets/f0c76f94-1450-46c1-a03a-856c846381eb" />
+
 
 ## Sample Output
+<img width="1280" height="357" alt="Screenshot 2026-12-18 152632" src="https://github.com/user-attachments/assets/ec1e1128-6215-4723-bf84-dbc3f8f59fb5" />
 
