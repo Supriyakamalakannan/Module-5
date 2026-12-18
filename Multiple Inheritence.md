@@ -24,6 +24,8 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-Add code here
+<img width="1267" height="706" alt="Screenshot 2026-12-18 152646" src="https://github.com/user-attachments/assets/d7d93b5f-1842-4a70-8a59-b2c519580549" />
+
 ## Output Example
+<img width="1268" height="247" alt="Screenshot 2026-12-18 152653" src="https://github.com/user-attachments/assets/c847cb80-3b5b-4de0-b81e-dabc960cc3b3" />
 
